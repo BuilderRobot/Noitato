@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bacd93118e4b0c49ab0025c5fc4b539, type: 3}
+  m_Name: IceBall
+  m_EditorClassIdentifier: 
+  displayName: Ice Ball
+  sprite: {fileID: 21300000, guid: d97ba3ac6f9485d499d6c5f51691f4d5, type: 3}
+  color:
+    serializedVersion: 2
+    rgba: 4292596568
+  description: brrrr freezy breezy
+  cost: 15
+  baseDamage: 3
+  baseSpeed: 5
+  baseLifetime: 5
+  basePierce: 0
+  baseBounces: 1
+  baseEffects:
+  - {fileID: 11400000, guid: 8b757834ef8535c4ebb7d70e9cc36179, type: 2}
+  - {fileID: 11400000, guid: 76ee9a76637695b48947060410a3c8e4, type: 2}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bacd93118e4b0c49ab0025c5fc4b539, type: 3}
+  m_Name: Fireball
+  m_EditorClassIdentifier: 
+  displayName: Fireball
+  sprite: {fileID: 21300000, guid: d97ba3ac6f9485d499d6c5f51691f4d5, type: 3}
+  color:
+    serializedVersion: 2
+    rgba: 4281958143
+  description: its on fire, duh
+  cost: 25
+  baseDamage: 1
+  baseSpeed: 15
+  baseLifetime: 2
+  basePierce: 1
+  baseBounces: 0
+  baseEffects:
+  - {fileID: 11400000, guid: e8e799bc0f59549438218742cfc9b8a8, type: 2}
+  - {fileID: 11400000, guid: 76ee9a76637695b48947060410a3c8e4, type: 2}

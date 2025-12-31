@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fcb67b4bb508bc45aec3c1ef87dc769, type: 3}
+  m_Name: Steak
+  m_EditorClassIdentifier: 
+  displayName: Steak
+  sprite: {fileID: 21300000, guid: a26cc3c3795e7f54884794cfa6daccff, type: 3}
+  color:
+    serializedVersion: 2
+    rgba: 4294967295
+  description: yum eat me
+  cost: 20
+  baseStatModifiers:
+  - {fileID: 11400000, guid: 3109c8e6212100c4dbf309ebee134fb2, type: 2}
+  - {fileID: 11400000, guid: 3b78147093a9f594db0e8c464627232c, type: 2}
